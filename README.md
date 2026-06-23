@@ -79,7 +79,7 @@ An end-to-end DevOps project built on AWS EKS covering infrastructure provisioni
 | **Infrastructure** | VPC, IAM, EKS cluster, and node groups provisioned with Terraform |
 | **Application** | FastAPI service containerised with Docker |
 | **Deployment** | Helm charts managed by ArgoCD with Auto Sync, Prune & Self-Heal |
-| **CI/CD** | GitHub Actions pipeline — Docker build → push → ArgoCD sync |
+| **CI/CD** | GitHub Actions pipeline - Docker build → push → ArgoCD sync |
 | **Autoscaling** | HPA configured and validated: scaled from 1 → 3 replicas under CPU load |
 | **Monitoring** | Prometheus metrics scraped, visualised in Grafana dashboards |
 
@@ -100,7 +100,7 @@ An end-to-end DevOps project built on AWS EKS covering infrastructure provisioni
 
 <div align="center">
 
-*Open to DevOps / Cloud Engineer roles — feel free to connect!*
+*Open to DevOps / Cloud Engineer roles - feel free to connect!*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shashikaran)
 
