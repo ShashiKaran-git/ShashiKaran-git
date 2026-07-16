@@ -12,7 +12,7 @@
 
 ## 👋 About Me
 
-I'm an aspiring DevOps Engineer passionate about Cloud, Kubernetes, Automation, and Infrastructure as Code.
+I'm an aspiring DevOps Engineer passionate about cloud, Kubernetes, Automation, and Infrastructure as Code.
 
 I enjoy building hands-on projects that combine **Infrastructure as Code, CI/CD, GitOps, and Kubernetes** — learning by actually deploying things, not just reading about them.
 
@@ -26,7 +26,7 @@ Recently I built and deployed a **Kubernetes AI Inference Platform on AWS EKS**,
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech stack
 
 <div align="center">
 
@@ -54,7 +54,7 @@ Recently I built and deployed a **Kubernetes AI Inference Platform on AWS EKS**,
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
-**Operating Systems**
+**Operating systems**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
@@ -76,7 +76,7 @@ An end-to-end DevOps project built on AWS EKS covering infrastructure provisioni
 
 | What | How |
 |------|-----|
-| **Infrastructure** | VPC, IAM, EKS cluster, and node groups provisioned with Terraform |
+| **Infrastructure** | VPC, IAM, EKS cluster, and node groups provisioned with terraform |
 | **Application** | FastAPI service containerised with Docker |
 | **Deployment** | Helm charts managed by ArgoCD with Auto Sync, Prune & Self-Heal |
 | **CI/CD** | GitHub Actions pipeline - Docker build → push → ArgoCD sync |
